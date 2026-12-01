@@ -28,7 +28,6 @@ A domain-style URL is enough. Do not paste the diff into the prompt and review i
 | --- | --- | --- |
 | `prUrl` | Yes | Full PR or MR URL |
 | `language` | No | Response language. Default is English. Set it when the user asks for another language. |
-| `mrId` | No | Optional tracking id the user already uses in their workflow |
 | `forceRegenerate` | No | `true` only when the user asks for a fresh review and wants to bypass the cached one |
 
 ## Before the call

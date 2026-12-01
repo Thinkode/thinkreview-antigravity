@@ -25,7 +25,7 @@ agy plugin validate --strict .
 agy plugin install .
 ```
 
-From GitHub, once this repository is public:
+From GitHub:
 
 ```bash
 agy plugin install https://github.com/Thinkode/thinkreview-antigravity
@@ -45,7 +45,6 @@ Antigravity should call `review_url_code` with that URL. Optional arguments:
 | --- | --- | --- |
 | `prUrl` | Yes | Full or domain-style PR/MR URL |
 | `language` | No | Response language. Default is English |
-| `mrId` | No | Tracking id for your own workflow |
 | `forceRegenerate` | No | `true` to bypass a cached review |
 
 ## Privacy and terms
